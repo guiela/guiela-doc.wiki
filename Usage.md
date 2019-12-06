@@ -15,7 +15,7 @@ Identifiant;Date;Description;Montant;Address
 10;18/11/2019;versement;100019;Ouagadougou, Burkina Faso
 11;19/11/2019;versement facture 1;100010;Accra, Ghana
 ```
-If you study the above code block you will observe how every value in it is separated with a `semicolon (;)`, the semicolon is the delimiter. Determining which delimiter is used in a CSV file is not automatic so Guiela requires that you inform it of the delimiter used in any CSV file you upload. If this is not set, the file input field fill remain disbled.
+If you study the above code block you will observe how every value in it is separated with a `semicolon (;)`, the semicolon is the delimiter. Determining which delimiter is used in a CSV file is not automatic so Guiela requires that you inform it of the delimiter used in any CSV file you upload. If this is not set, the file input field fill remain disabled.
 
 **Guiela supports only two delimiter for now which is the semicolon (;) and a comma (,) but if you wish we add more support for other characters please open up an issue.**
 
